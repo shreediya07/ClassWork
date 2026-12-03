@@ -1,0 +1,40 @@
+
+<div class="product-card">
+
+    <!-- Product Image -->
+    <img
+        src="{{thumbnail}}"
+        alt="{{title}}"
+        class="product-image"
+    />
+
+    <!-- Product Title -->
+    <h2>{{title}}</h2>
+
+    <!-- Product Brand -->
+    <p class="brand">
+        Brand: {{brand}}
+    </p>
+
+    <!-- Product Price -->
+    <p class="price">
+        Price: {{formatCurrency price}}
+    </p>
+
+    <!-- Product Discount -->
+    <p class="discount">
+        Discount: {{discountPercentage}}%
+    </p>
+
+    <!-- Product Tags -->
+    <div class="tags">
+        <h3>Product Tags</h3>
+
+        {{#each tags}}
+            <span class="tag {{#if @first}}first-tag{{/if}}">
+                {{this}}
+            </span>
+        {{/each}}
+    </div>
+
+</div>
